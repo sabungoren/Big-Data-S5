@@ -1,0 +1,6 @@
+topic,start,peak_date,peak_value_smoothed,total_volume,days_to_half,days_to_threshold,censored,last_vs_peak,n_waves,fit_from,k_decay,baseline,pred_end_date,note
+GTA_VI,2026-11-05,2026-11-19,1500.7,9354,,,True,0.53,1,2026-11-19,1.011,685.0,,baseline hasil fit di atas ambang: isu belum 'selesai' menurut definisi ini
+Jen-Hsun_Huang,2026-10-30,2026-11-13,946.0,7499,3.0,6.0,False,0.42,2,2026-11-24,,,,"gelombang terbaru baru 2 hari, belum cukup untuk prediksi"
+Karhutla,2026-10-03,2026-10-16,769.0,10714,9.0,21.0,False,0.04,1,2026-10-16,0.101,21.0,,sudah di bawah ambang pada data terakhir (lihat days_to_threshold)
+Pengunduran_Gibran,2026-10-29,2026-11-11,1904.3,9181,3.0,9.0,False,0.05,1,2026-11-11,0.31,0.0,,sudah di bawah ambang pada data terakhir (lihat days_to_threshold)
+Prabowo_Disadap,2026-10-21,2026-11-04,1743.7,9937,2.0,7.0,False,0.05,1,2026-11-04,0.647,47.0,,sudah di bawah ambang pada data terakhir (lihat days_to_threshold)
