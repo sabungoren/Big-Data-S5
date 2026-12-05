@@ -1,0 +1,78 @@
+[
+ {
+  "tema": "Politik",
+  "topic": "Penangkapan_Penghasut",
+  "kind": "news",
+  "id": "9d5e399e76eebe6f",
+  "content_hash": "9e93db20e9383a99208bfee3258d7a73",
+  "source_domain": "kompas.com",
+  "title": "Cerita Pedagang Singkong Pekalongan Usai Ditahan Bareskrim: Cukup Sekali Seumur Hidup",
+  "snippet": "“Saya tidak melakukan penghasutan. Itu benar-benar bentuk kekesalan saya yang selama ini bolak-balik Jakarta-Pekalongan, tapi demo berkali-kali...\".",
+  "url": "https://regional.kompas.com/read/2026/11/06/200448078/cerita-pedagang-singkong-pekalongan-usai-ditahan-bareskrim-cukup-sekali",
+  "published_at": "2026-11-05T17:00:00Z",
+  "collected_at": "2026-12-04T23:15:28Z",
+  "tone": -3.12,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Penangkapan_Penghasut",
+  "kind": "news",
+  "id": "7c6d1126eb0a0ccf",
+  "content_hash": "2787ceaaaaed3b41e3d59ca3593e7686",
+  "source_domain": "kompas.com",
+  "title": "Grup WhatsApp hingga TikTok, Cara PKL \"Kasak-kusuk\" Titik Demo",
+  "snippet": "Para pedagang terus memantau informasi soal demonstrasi agar tidak salah menentukan titik aksi yang hendak mereka datangi.",
+  "url": "https://megapolitan.kompas.com/read/2026/11/11/18020351/grup-whatsapp-hingga-tiktok-cara-pkl-kasak-kusuk-titik-demo",
+  "published_at": "2026-11-10T17:00:00Z",
+  "collected_at": "2026-12-04T23:14:52Z",
+  "tone": -3.7,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Penangkapan_Penghasut",
+  "kind": "news",
+  "id": "efffd4c9fdfecf07",
+  "content_hash": "06a1c9e676fc58bdad0dd989c76805ae",
+  "source_domain": "kompas.com",
+  "title": "Mahasiswa Aceh Didakwa Sebar Konten Penghasutan Demo Agustus, Terancam 4,5 Tahun Penjara",
+  "snippet": "Mahasiswa Aceh, Ube, disebut mengunggah konten yang dinilai mengandung unsur provokasi melalui akun Instagram @komite_independenkampus pada 15 Agustus",
+  "url": "https://megapolitan.kompas.com/read/2026/11/26/10005381/mahasiswa-aceh-didakwa-sebar-konten-penghasutan-demo-agustus-terancam-45",
+  "published_at": "2026-11-25T17:00:00Z",
+  "collected_at": "2026-12-04T23:14:52Z",
+  "tone": -3.23,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Penangkapan_Penghasut",
+  "kind": "news",
+  "id": "08b01a0966290173",
+  "content_hash": "f5ae8af92e203b08c5a90caa6993f7e0",
+  "source_domain": "kompas.com",
+  "title": "Mahasiswa Aceh Ube Bantah Dakwaan Penghasutan Demo, Sebut Unggahannya Bentuk Kritik",
+  "snippet": "Ube membantah menghasut massa lewat unggahan Instagram. Dia menyebut konten tersebut merupakan luapan kekecewaan terhadap perlakuan represif aparat.",
+  "url": "https://megapolitan.kompas.com/read/2026/11/27/13564541/mahasiswa-aceh-ube-bantah-dakwaan-penghasutan-demo-sebut-unggahannya",
+  "published_at": "2026-11-26T17:00:00Z",
+  "collected_at": "2026-12-04T23:14:52Z",
+  "tone": -3.45,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ }
+]

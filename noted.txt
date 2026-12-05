@@ -1,0 +1,12 @@
+GDELT tidak jadi dipakai karena ia hanya menyimpan arsip ~3 bulan terakhir. 
+itulah alasan kenapa irisan bulan juni dan juli berakhir raw=0.
+lek dipaksa akan terjadi ketidak seimbangan data pada 3 bulan pertama dan terakhir 
+
+kode untuk run baru (topics_test)
+python 1_scrape_news.py --topics topics_test.txt --raw-dir raw_data_test --audit crawl_audit_test.csv --skip-gdelt
+hapus hasil test 
+Remove-Item -Recurse -Force raw_data_test, crawl_audit_test.csv -ErrorAction SilentlyContinue
+
+Dalam rentang 6 bulan, media massa di Indonesia umumnya hanya menerbitkan sekitar 50–300 artikel unik untuk satu isu spesifik (total hanya ~10.000–15.000 baris untuk 100 topik).
+ewakili "Atensi Jagat Maya" yang Sesungguhnya: Portal berita hanya mencerminkan agenda redaksi (kapan jurnalis menulis dan berhenti meliput). Sebaliknya, unggahan video kreator dan komentar netizen di YouTube mencerminkan partisipasi, emosi, dan percakapan langsung warga internet.
+Mengapa Tanpa API Key (scrapetube + youtube-comment-downloader): Google membatasi YouTube Data API v3 gratis hanya 10.000 unit per hari

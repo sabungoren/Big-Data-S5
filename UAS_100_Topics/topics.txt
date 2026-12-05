@@ -1,0 +1,100 @@
+Politik | KUHAP_Baru | rancangan KUHAP baru
+Politik | UU_Polri | revisi UU Polri
+Politik | Reshuffle_Kabinet | reshuffle kabinet
+Politik | Polemik_Tapera | polemik Tapera
+Politik | Korupsi_Timah | korupsi timah
+Politik | Pembatasan_Pertalite | pembatasan Pertalite
+Politik | Sengketa_Pilkada | sengketa pilkada ulang
+Politik | RUU_Penyiaran | RUU Penyiaran
+Politik | Tunjangan_Pejabat | tunjangan pejabat
+Politik | Impor_Beras | polemik impor beras
+Politik | Demo_Agustus | demo Agustus 2026
+Politik | Keracunan_MBG | keracunan MBG
+Politik | Suap_BPN | suap BPN Jatim
+Politik | Pejabat_Lapas | pejabat Lapas Cibinong
+Politik | Evaluasi_Prabowo | dua tahun Prabowo
+Politik | UU_Data | UU Satu Data
+Politik | Prabowo_Belanda | kunjungan Prabowo Belanda
+Politik | Konflik_Papua | kekerasan Tanah Papua
+Politik | Pencak_Silat | pencak silat dunia
+Politik | Penangkapan_Penghasut | penghasut demo TikTok
+Bencana | Erupsi_Lewotobi | erupsi Gunung Lewotobi
+Bencana | Erupsi_Semeru | erupsi Gunung Semeru
+Bencana | Karhutla_Riau | karhutla Riau
+Bencana | Kekeringan_Jateng | kekeringan Jawa Tengah
+Bencana | Gempa_Megathrust | gempa megathrust
+Bencana | Banjir_Sumatera | banjir bandang sumatera
+Bencana | Banjir_Rob | banjir rob Jakarta
+Bencana | Polusi_Jabodetabek | polusi udara Jabodetabek
+Bencana | Limbah_Pesisir | pencemaran limbah pesisir
+Bencana | Raja_Ampat | tambang Raja Ampat
+Bencana | KM_Virgo | KM Virgo Transport
+Bencana | Karhutla_Papua | karhutla Papua Selatan
+Bencana | Bus_Gunungkidul | kecelakaan bus Gunungkidul
+Bencana | Bandung_Barat | bencana Bandung Barat
+Bencana | Pengungsian_Sorong | pengungsi Sorong
+Bencana | Erupsi_Marapi | erupsi Gunung Marapi
+Bencana | Tambang_Pongkor | tambang ilegal Pongkor
+Bencana | Bencana_Pancaroba | bencana masa pancaroba
+Bencana | Jembatan_Aceh | pascabencana Aceh
+Bencana | Erupsi_Dukono | erupsi Gunung Dukono
+Hiburan | Piala_Dunia | timnas kualifikasi piala
+Hiburan | Piala_AFF | piala AFF 2026
+Hiburan | Megawati_Hangestri | Megawati Hangestri voli
+Hiburan | GTA_VI | GTA VI
+Hiburan | MPL_Indonesia | MPL Indonesia
+Hiburan | Nintendo_Switch | Nintendo Switch 2
+Hiburan | Konser_Jakarta | konser Jakarta
+Hiburan | Film_Horor | film horor Indonesia
+Hiburan | Perceraian_Artis | perceraian artis
+Hiburan | Comeback_KPop | comeback KPop
+Hiburan | Rahmat_Erwin | Rahmat Erwin emas
+Hiburan | Asian_Games | Asian Games 2026
+Hiburan | Persib_ACL | Persib ACL 2
+Hiburan | The_Weeknd | konser The Weeknd
+Hiburan | Festival_Pestapora | Pestapora 2026
+Hiburan | Guruh_Soekarnoputra | Guruh Soekarnoputra meninggal
+Hiburan | Konser_iKON | konser iKON Jakarta
+Hiburan | Festival_LaLaLa | LaLaLa Festival 2026
+Hiburan | Konser_Afgan | konser Afgan 2026
+Hiburan | Mak_Yong | Mak Yong UNESCO
+Ekonomi | PPN_12 | PPN 12 persen
+Ekonomi | Kurs_Rupiah | kurs rupiah dolar
+Ekonomi | PHK_Tekstil | PHK industri tekstil
+Ekonomi | Harga_Beras | harga beras naik
+Ekonomi | Emas_Antam | harga emas Antam
+Ekonomi | Suku_Bunga | suku bunga BI
+Ekonomi | Cukai_Rokok | cukai rokok naik
+Ekonomi | Daya_Beli | daya beli turun
+Ekonomi | Kebangkrutan_Ritel | ritel tutup gerai
+Ekonomi | UMP_2027 | kenaikan UMP 2027
+Ekonomi | Biodiesel_B50 | biodiesel B50
+Ekonomi | Pencairan_BSU | pencairan BSU 2026
+Ekonomi | BUMN_Danantara | IPO BUMN Danantara
+Ekonomi | Diskon_Tol | diskon tarif tol
+Ekonomi | Kereta_Nataru | tiket kereta Nataru
+Ekonomi | Ekonomi_Digital | Perpres 98 2026
+Ekonomi | Tax_Deduction | super tax deduction
+Ekonomi | Belanja_Perpajakan | belanja pajak 2026
+Ekonomi | Investasi_Data | investasi pusat data
+Ekonomi | Defisit_Jasa | defisit sektor jasa
+Teknologi | Mobile_Banking | mobile banking error
+Teknologi | Pusat_Data | pusat data nasional
+Teknologi | iPhone_18 | rilis iPhone 18
+Teknologi | AI_Deepfake | tren AI deepfake
+Teknologi | Pemblokiran_Komdigi | pemblokiran Komdigi
+Teknologi | Kebocoran_Data | kebocoran data pribadi
+Teknologi | Judi_Online | blokir judi online
+Teknologi | Pinjol_Ilegal | blokir pinjol ilegal
+Teknologi | Gangguan_QRIS | QRIS error
+Teknologi | Satelit_Internet | internet satelit Indonesia
+Teknologi | Hoaks_Internet | hoaks internet mati
+Teknologi | Satelit_SpaceX | satelit pusat data
+Teknologi | Konferensi_Robot | konferensi robot dunia
+Teknologi | Komputasi_AI | pusat komputasi AI
+Teknologi | Harvest_Moon | Harvest Moon 2026
+Teknologi | Food_Fest | TikTok Food Fest
+Teknologi | Kakek_Kerupuk | viral pemalakan kakek
+Teknologi | Pengusiran_Sundak | viral Pantai Sundak
+Teknologi | Pengadaan_KRL | pengadaan KRL baru
+Teknologi | Credit_Scoring | AI credit scoring

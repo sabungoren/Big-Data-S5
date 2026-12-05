@@ -79,7 +79,7 @@ def clean_text(s):
 def clean(df):
     n0 = len(df)
     df = df.copy()
-    df["published_at"] = pd.to_datetime(df["published_at"], utc=True, errors="coerce")
+    df["published_at"] = pd.to_datetime(df["published_at"], format="mixed", utc=True, errors="coerce")
     df = df.dropna(subset=["published_at"])
 
     # buang record GDELT yang hanya berisi metadata GKG (bukan teks)
@@ -104,7 +104,7 @@ WEIGHTS = {"comment": 1.0, "video": 1.0, "news": 1.0}  # ubah jika ingin membobo
 def daily_series(df):
     df = df.copy()
     df["date"] = df["published_at"].dt.tz_convert(None).dt.floor("D")
-    last_day = df["collected_at"].pipe(pd.to_datetime, utc=True).max().tz_convert(None).floor("D")
+    last_day = pd.to_datetime(df["collected_at"], format="mixed", utc=True).max().tz_convert(None).floor("D")
     df = df[df["date"] < last_day]  # hari terakhir crawl belum lengkap
     df["w"] = df["kind"].map(WEIGHTS)
 

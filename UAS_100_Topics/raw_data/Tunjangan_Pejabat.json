@@ -1,0 +1,654 @@
+[
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "6bac9e60c4a00bf2",
+  "content_hash": "0b636f51bac24ea1c8bfd75286fb9ff5",
+  "source_domain": "detik.com",
+  "title": "Wabup Indramayu Jadi Tersangka Korupsi Tunjangan Rumah DPRD",
+  "snippet": "Kejati Jabar menetapkan Wakil Bupati Indramayu Syaefudin sebagai tersangka korupsi tunjangan DPRD 2022-2025. Dua pejabat lainnya juga terlibat.",
+  "url": "https://detik.com/jabar/hukum-dan-kriminal/d-8529539/wabup-indramayu-jadi-tersangka-korupsi-tunjangan-rumah-dprd",
+  "published_at": "2026-06-12T09:45:40Z",
+  "collected_at": "2026-12-04T21:49:24Z",
+  "tone": -10.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "00ae6fdb87438bc9",
+  "content_hash": "f514673a6473f9656a95d1bd1ce18c06",
+  "source_domain": "detik.com",
+  "title": "Jadi Tersangka, Wabup Indramayu Mangkir Panggilan Kejati Jabar",
+  "snippet": "Wakil Bupati Indramayu Syaefudin ditetapkan sebagai tersangka korupsi tunjangan DPRD. Dua pejabat lainnya juga terlibat. Kerugian negara mencapai Rp 18 miliar.",
+  "url": "https://detik.com/jabar/hukum-dan-kriminal/d-8529604/jadi-tersangka-wabup-indramayu-mangkir-panggilan-kejati-jabar",
+  "published_at": "2026-06-12T10:03:33Z",
+  "collected_at": "2026-12-04T21:49:24Z",
+  "tone": -10.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "07a17854569200c8",
+  "content_hash": "bc72eb0ad827ec2405a94cd5993625b8",
+  "source_domain": "detik.com",
+  "title": "Wabup Indramayu Terjerat Kasus Korupsi Rp18 M",
+  "snippet": "Wakil Bupati Indramayu, Syaefudin, ditetapkan sebagai tersangka korupsi tunjangan perumahan DPRD 2022-2025. Kasus ini melibatkan dua mantan pejabat lainnya.",
+  "url": "https://detik.com/jabar/cirebon-raya/d-8529962/wabup-indramayu-terjerat-kasus-korupsi-rp18-m",
+  "published_at": "2026-06-13T00:15:30Z",
+  "collected_at": "2026-12-04T21:49:24Z",
+  "tone": -10.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "63f7de1a2dbe3486",
+  "content_hash": "73308443c9d1de5996fa172bccb56c6d",
+  "source_domain": "detik.com",
+  "title": "Jadi Tersangka Korupsi, Segini Harga Kekayaan Wabup Indramayu",
+  "snippet": "Wakil Bupati Indramayu Syaefudin ditetapkan tersangka korupsi tunjangan DPRD 2022-2025, bersama dua mantan pejabat. Kerugian negara mencapai Rp 18 miliar.",
+  "url": "https://detik.com/jabar/berita/d-8530396/jadi-tersangka-korupsi-segini-harga-kekayaan-wabup-indramayu",
+  "published_at": "2026-06-13T08:00:18Z",
+  "collected_at": "2026-12-04T21:49:24Z",
+  "tone": -10.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "c85c4a5bab216e0f",
+  "content_hash": "f788da92be1d40d75477d061c2e97d34",
+  "source_domain": "detik.com",
+  "title": "Duduk Perkara Wabup Indramayu Jadi Tersangka Korupsi Rp 18 M",
+  "snippet": "Wakil Bupati Indramayu Syaefudin ditetapkan sebagai tersangka korupsi tunjangan perumahan DPRD 2022-2025. Kasus ini melibatkan dua pejabat lainnya.",
+  "url": "https://detik.com/jabar/hukum-dan-kriminal/d-8531906/duduk-perkara-wabup-indramayu-jadi-tersangka-korupsi-rp-18-m",
+  "published_at": "2026-06-14T23:44:12Z",
+  "collected_at": "2026-12-04T21:49:24Z",
+  "tone": -10.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "7274d9778d9d2d1a",
+  "content_hash": "7c0793c19e79339af7a068246fd0924e",
+  "source_domain": "kuninganmass.com",
+  "title": "Sekda Bicara Soal Pemanggilan 2 Pejabat oleh Kejaksaan Buntut Tunjangan Dewan, Kini 4 ASN Juga Dipanggil",
+  "snippet": "Sekda Bicara Soal Pemanggilan 2 Pejabat oleh Kejaksaan Buntut Tunjangan Dewan, Kini 4 ASN Juga Dipanggil",
+  "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOdnh5ck1YaFVDSFM1S19LdGJRVU5mQTA5alAxTThiN0R4MmhKWlZXRXdJQV9XOFNNbDM0UXhRWlVMeFE1dFd3X0pySWtCSkREU2ZKMnVNVUNHLXdYejZpamFOcXpmUFpvYkt1NVl5YnlDTTFtOW1rNkJNYU5CeHIwd2FmNy1PMXpWclFPeXRwQ2pFTl9neUJsSVZtOFZjemJuaUtSZ2VCbXNwOHBLX29KRXpkSzh0UkZwak9VQklXcUtPTUljdVVSaQ?oc=5",
+  "published_at": "2026-07-15T07:00:00Z",
+  "collected_at": "2026-12-04T21:46:11Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "b6d6e562a530ae0b",
+  "content_hash": "74c41b9dd831789ce4dce558d8175b1e",
+  "source_domain": "wartaekonomi.co.id",
+  "title": "Pemda Megap-Megap Bayar Gaji PPPK, Pakar UGM Usul Potong Gaji Komisaris BUMN dan Pangkas Tunjangan Pejabat Eselon I dan II",
+  "snippet": "Pemda Megap-Megap Bayar Gaji PPPK, Pakar UGM Usul Potong Gaji Komisaris BUMN dan Pangkas Tunjangan Pejabat Eselon I dan II",
+  "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNeTZQRVhDVGwzM0MxRl9FcFlwSnlQNEd4cnVteXBqay1iQVJrNjNRREZPVm1PYjl6djc2S3RVYVJUWVpCVVhUbTVLaTIxa0xGQXZURmxiQzYwUDV3YmFBaWRCck92NGd6Y1E0NWJGYzFmQWVQamE1RXRKNW53eEJRMjhpU1FfY0x4R19yWTZLY0VLamd2V01PZXlsWDdqM0dEQ3cyUlZOOU5famFQTjJzVjhvQWphM1JkbXl1R1U1RXlPbkg2SWR0OWJ3clpCVHdDb1VIUkdxZENOR0hLQU9xYTBCTnlaT1djMDdGUENkRDDSAfYBQVVfeXFMTWIwQ2E5VTFRVkJiV1M2cTJIcmhndXZ0Zk9fSFE0MWxjckxVUjN4bFNjeHZvWnZmeDl1TzB2TVNnRTBBS2M4SURYYlFIbVhKSUwxd2JxOS0tMXotYnVDMGZ2RUlQX091WnZONkg5VlFzSFkxMG83c2xTUFhUbEpHNHRiOGRmQVIydVYwZ0M3Q05XMTgyeXNEM0d5V0xlZHJMTTY1amJ4X0phbkZxRk94NmtvbE5YTFpDbUFqM3U0X3JxaG5GZTI0bGdvWnFxR0tDdU5kS3FtdXM0aUpxMUNSTllZY292MTkxc3JvcXE1aTNJakFlVFlB?oc=5",
+  "published_at": "2026-07-17T07:00:00Z",
+  "collected_at": "2026-12-04T21:46:11Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "1b29a0ecb74d3f86",
+  "content_hash": "d6058b88bc925be3abe5ad8b3734dec2",
+  "source_domain": "detik.com",
+  "title": "Pemda Kesulitan Bayar Gaji PPPK, Pakar UGM Usul Pakai Tunjangan Pejabat",
+  "snippet": "Pemda Kesulitan Bayar Gaji PPPK, Pakar UGM Usul Pakai Tunjangan Pejabat",
+  "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUm1BcDM3cFQ2OEpSY0xoRk9wQXVsZVgwTzlPUGlkb0lGZ3VOUUE0VVFfN2pXZjIwNzVTbTE5WHJEUGJqNlBEQzFuWXpIWkhKT29SX2RrVnRmRDhnT2h0V0U5aXBYNmhPdHBjVGg1Qjl0Nl95M19OeXhEM1dkbGo0MkVGVEdaMmFDWUthSjFOUjViMVpBeVpWaTBjQUJWOUNJcDh2OVcxeEM3VFBOTG0tU1dJTmprb2NC0gG-AUFVX3lxTFAtYklGNzhPWnJxUjVsR0RHczZoUUpiNWpiVHNhc3RpRjhuTDRFV1AwRTBmZ0lCUWpSWmhmRXEyWEY3MXFQSU85dXdqSWdyc1pTUmpRZnlIR3RYN2pTY2lveXE5eC1hS2QzS0VZX2laSWRaV2oxOTRLUV9qRjM3dGxZX29CdTFjT1B3TXMwTXgxM1dQdTVKT3pCb2tyanV0NEFzSl9lY281R0tyaklJY25Jcnh4R1hyWWVPS0Rtb1E?oc=5",
+  "published_at": "2026-07-18T07:00:00Z",
+  "collected_at": "2026-12-04T21:46:11Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "b22d2730ba1ff674",
+  "content_hash": "870b79e00979b8c313cc9f376b7dd62f",
+  "source_domain": "nu.or.id",
+  "title": "Gaji, Tunjangan, dan Audit Kekayaan Pejabat pada Zaman Khalifah Umar bin Khattab",
+  "snippet": "Gaji, Tunjangan, dan Audit Kekayaan Pejabat pada Zaman Khalifah Umar bin Khattab",
+  "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNRzk5cjd5VWNjd3ZCNDFPWER6bWowc2JRcE1xeUVrNmtJWk9tekpEVS01NEZteWc1UU0yb2lnbG5Vd3kwMmk4RTFKZjhzdWdmX0hObU1OUU5TYkxrbDdwaTFEMDJBTTY4YnB1QTdBS2NPR1UxZDExcFJUbzZ6Q1BVRXFvNGh0a3JEdlptU09qc2RXN0ptSDJWYUhEWFJjSDlEaExvWXllYUZGNU9tbXBFOG55ZEdqaFpZV1lMajBEbU7SAcYBQVVfeXFMUGxDNnhiS1psYjFEZEgxSkowekY4cVYyOXhmS2RzQy1wUEV1N2FNMGYwMU1jTjl5ZlRTZFdKekNFWlF1RzlmYUxwaWhQNy01ZTh6WFUzcFZZQ2UtamduSExCTWEyRzBMNFJ6bDRJVE0wdy1aV1N3Zno5cmtSMWtMN2lIQVdXTzZ4YVF1d2dhSU0zLWJGdktVS3BWTXlLZ1RRcHFHVlJJSEg2M1Zib1R4b3h2R1ZoU01fNlRlR2dhSFlYNmpRaVFB?oc=5",
+  "published_at": "2026-07-26T07:00:00Z",
+  "collected_at": "2026-12-04T21:46:11Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "41fd400cb35528bf",
+  "content_hash": "178d006ca824df141f0520581c863763",
+  "source_domain": "tribunnews.com",
+  "title": "Tunjangan Kinerja Pejabat TNI Naik, Al Araf: Pangkat Kopral atau Sersan juga Harus Dipikirkan",
+  "snippet": "Tunjangan Kinerja Pejabat TNI Naik, Al Araf: Pangkat Kopral atau Sersan juga Harus Dipikirkan",
+  "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNSGlmaExNUjBSeGJWT1NGWVdaS0s3MnM5bzV3X1FxMTA3Y1pGOG1xUGpLbks4Z1dIUThVMGd4b3lsNjRWc2d2REhxQnR0RTVKUHdpN2Z4Z3ViTVhGWFY0cjc1NUtYSnk4TTFaNGlEMzcweUp5TWx3SXVYVVRxNV91T1FmVU5rSk5ZV0F2anJuOFdBaDVLN2gtaVF4VXVrQ3p5ckVvblBBOFpNZExNZFJsT19FRi1GelRXWEVvaXBIajhYa09kZ1ZLMEs3NWxFQ2xW?oc=5",
+  "published_at": "2026-07-29T07:00:00Z",
+  "collected_at": "2026-12-04T21:46:11Z",
+  "tone": 7.14,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "5b6fb71581021070",
+  "content_hash": "ff147c43e09756ba36af74df1acde42b",
+  "source_domain": "kompas.com",
+  "title": "Dedi Mulyadi Sentil Pejabat Jabar, Harus Malu Jika Masih Minta Tunjangan di Tengah Kesulitan Rakyat",
+  "snippet": "Dedi Mulyadi Sentil Pejabat Jabar, Harus Malu Jika Masih Minta Tunjangan di Tengah Kesulitan Rakyat",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQYmN6RUpmU1FFYTlxeUIyR19oeG5HN1I1VF9xUDRlNVJBSmd2SnMzb0l3ZzhNMHZ4a2ZhdWFzMmlpNzgzRTh3ZlVleUJxbVdlRkV0S2VhWkpxV2hoVmJ2dzUxbzlyM2UxUXVFQ09Gc3QzWUxVbmZXeG9lNWhUaDVGOS1VT0lMdnl3ZXZfbVRudkl0N29CTEs5U2cwTjhhVTJIbEd2czJkU3ZzUDhRZWRBdXN6N28tbWV2aHRaS0R1Tmk5akdXZ3c?oc=5",
+  "published_at": "2026-08-18T07:00:00Z",
+  "collected_at": "2026-12-04T21:46:43Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "52324821a0e07023",
+  "content_hash": "2186a742795cb6b909f8009bb596cdae",
+  "source_domain": "viva.co.id",
+  "title": "KDM Sebut Pejabat Jabar Seharusnya Malu Tuntut Kenaikan Tunjangan dan Fasilitas",
+  "snippet": "KDM Sebut Pejabat Jabar Seharusnya Malu Tuntut Kenaikan Tunjangan dan Fasilitas",
+  "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPb1BRT0JxMG5talpNaTF0QW1NUVBoY2Nqbm5HYWdmLVc4TUNKanZmanF0ajBMRDVXM1ZrUVB3aVpjU0pCa0VHZkg3YkdWb3lVN25xakRDTUIyNG1BRkwyejlZWkRDazZ6WDdJc1pEVld2ejVfWXdtbENSS3FUUjR2RWV0Wl9aVHpUY2NPbmZLZWh1Q2VNYlJmazllcGZWWUQyeDV3bWlKUmlZMWF0UExjTndjMUo5Q0VRSk9uVHFlZE9fVU120gHKAUFVX3lxTE01S1NYazZLQ3hGS1Mxb2kwTVRnTUx3MUNGQUQ1a3R0WlBhZ0x5Wmo3RkkycmFfVVVDX0ZhMzVwNkxtRGFUYi12Q2ZrOEx6dUZoV3hwczF2aER4V2VMSXZxQ19kdkhKT1cyUU5OSlgwbzJhdlhtVFFiY0ozVE5jTGZWbFU3dnU3dkR5aWxQcDh1MzFIcHF6bi1hVDRnTWhDZk42QkN4NHRHQ0w0Z0tEbWRrWkdvOGdQNk1pcUowRkwta0YtTXV5RDJFUmc?oc=5",
+  "published_at": "2026-08-18T07:00:00Z",
+  "collected_at": "2026-12-04T21:46:43Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "73643534f6bb5513",
+  "content_hash": "f3aed2ae2c14461798046aff59f086b0",
+  "source_domain": "kompas.com",
+  "title": "[FULL] KDM Minta Maaf Warga Jabar Belum Merdeka, Sentil Pejabat jika Terus \"Ngemis\" Tunjangan",
+  "snippet": "[FULL] KDM Minta Maaf Warga Jabar Belum Merdeka, Sentil Pejabat jika Terus \"Ngemis\" Tunjangan",
+  "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOYVJjeU43NXh6NUs4Yk1YckhCaGJBdTlqVzZqUjFSMUd0YzVmdlA5dEFNY0Z5VnZKRFZESXJtY19uVHpEdGxFTG80Q2puUi1naVhGR2J2eUxJLTdtSmk3OVZLZFVWUlFIbHdyZDZ2Z2xGMV82X19wYmk5RFBwNGZKODVGQmI5dG5fcFgxM3YwZHh3alZFUUY2N2sxVHJVLWhKZkloQ3BScmJKNmNzWXdFbWRUT3VFTDZZbE5XUHYzS19qaXgzRXc?oc=5",
+  "published_at": "2026-08-18T07:00:00Z",
+  "collected_at": "2026-12-04T21:47:13Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "video",
+  "id": "bc7fb18ab83aea8a",
+  "content_hash": "ead23b3cf75d3a958f5758c10cc6feb4",
+  "source_domain": "Tribun MedanTV",
+  "title": "ULTIMATUM Dedi Mulyadi ke Pejabat Jabar saat HUT ke 81 RI: Harus Malu Minta Kenaikan Tunjangan❗",
+  "snippet": "Download aplikasi berita TribunX di Play Store atau App Store untuk dapatkan pengalaman baru TRIBUN-MEDAN.COM - Gubernur Jawa Barat Dedi Mulyadi menyampaikan permintaan maaf terbuka kepada masyarakat. Ia juga melontarkan kritik keras terhadap budaya feodalisme di lingkungan birokrasi. Dedi menyor",
+  "url": "https://youtube.com/watch?v=bet8DTihO34",
+  "published_at": "2026-08-18T08:30:33Z",
+  "collected_at": "2026-12-04T21:51:18Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 1484,
+   "likes": 16,
+   "comments": 4
+  },
+  "video_id": "bet8DTihO34"
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "0026eaea0bba64bb",
+  "content_hash": "0df8d9f2e6831f1525fece4696b3ec60",
+  "source_domain": "antaranews.com",
+  "title": "Kejagung usulkan peningkatan tunjangan pegawai di wilayah 3T",
+  "snippet": "Arsip Foto - Pejabat baru di lingkungan Kejaksaan Agung (Kejagung), yakni Wakil Jaksa Agung Asep Nana Mulyana (kiri), Jaksa Agung Muda Tindak Pidana Khusus (Jampidsus) Kuntadi (kanan), Jaksa Agung ...",
+  "url": "https://antaranews.com/berita/5719672/kejagung-usulkan-peningkatan-tunjangan-pegawai-di-wilayah-3t",
+  "published_at": "2026-08-31T16:16:00Z",
+  "collected_at": "2026-12-04T21:48:28Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "d6d6d6b032eed843",
+  "content_hash": "e924161a224b4f61377e55cd2d742640",
+  "source_domain": "halloriau.com",
+  "title": "Siap-siap Potong Tunjangan! DPRD Riau Beri Ultimatum Pejabat yang Malas Gali Potensi Pajak",
+  "snippet": "Siap-siap Potong Tunjangan! DPRD Riau Beri Ultimatum Pejabat yang Malas Gali Potensi Pajak",
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQXo0a1RmZ0NxRkFQVUFLX1RJbEZDQ01oTjBZY01VRXVmWmlQUFBjaDE0VS1RbGs5MFhsUmtvTkZCVmxiTFJqeVl2aERzWDZ6ZTV5a1FYUjBQaFNocXVYR1J6WFlRQUdUTE9DWHU1NVNOYU1vZmg2Wms2NFJ4NEk0djVFWV9yZXF6X1RLaFJ1dnpUME50QXhTQ2V1TTNUWkp0RFdkc0d2by12aVdKMkgzR3hVdlZnUEV1Q2M1ejREek9CRlBvR1l3MktNVWlJYTBKODZoTXJIYkpOUQ?oc=5",
+  "published_at": "2026-09-01T07:00:00Z",
+  "collected_at": "2026-12-04T21:46:43Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "comment",
+  "id": "62e055e6da5e963b",
+  "content_hash": "02269fee59f7b9b22e6ad26da9679bc5",
+  "source_domain": "Tribun MedanTV",
+  "title": "KDM semoga jadi RI 1..❤❤❤",
+  "snippet": "",
+  "url": "https://youtube.com/watch?v=bet8DTihO34&lc=Ugyb4cb2m_iBUAxIEIx4AaABAg",
+  "published_at": "2026-09-04T21:51:23Z",
+  "collected_at": "2026-12-04T21:51:23Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  "video_id": "bet8DTihO34"
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "comment",
+  "id": "7c7798af7578900a",
+  "content_hash": "74b4787902f9739601138d4e3beddbe9",
+  "source_domain": "Tribun MedanTV",
+  "title": "Mantap 🤩 Londo Ireng sebenarnya adalah Pejabat yang suka menghambur-hamburkan Uang Rakyat untuk Kepentingam Pribadi & bikin program nggak jelas (KDMP dll) sebagai Modus, sarana Korupsi...",
+  "snippet": "",
+  "url": "https://youtube.com/watch?v=bet8DTihO34&lc=UgzEyX0FhZK3txKCcmF4AaABAg",
+  "published_at": "2026-09-04T21:51:23Z",
+  "collected_at": "2026-12-04T21:51:23Z",
+  "tone": -4.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  "video_id": "bet8DTihO34"
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "comment",
+  "id": "6f462943e4538382",
+  "content_hash": "dffb2a4e0e93219096f3f94c3fc3827a",
+  "source_domain": "Tribun MedanTV",
+  "title": "1:06 Sebenarnya yang dimaksud adalah orang yang suka ngomong \"Hei Antek-antek asing\" dan \"Londo Ireng\" padahal dirinya sendiri juga adalah keturunan dari Londo Ireng",
+  "snippet": "",
+  "url": "https://youtube.com/watch?v=bet8DTihO34&lc=UgzKZCxrjchQzESQcCB4AaABAg",
+  "published_at": "2026-09-04T21:51:23Z",
+  "collected_at": "2026-12-04T21:51:23Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  "video_id": "bet8DTihO34"
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "comment",
+  "id": "24729cbcaca8c5e6",
+  "content_hash": "c61de1835a3f11b225729dde493612f3",
+  "source_domain": "Tribun MedanTV",
+  "title": "Wowo ???",
+  "snippet": "",
+  "url": "https://youtube.com/watch?v=bet8DTihO34&lc=UgzKZCxrjchQzESQcCB4AaABAg.A_dogLSxBpuA_e2JxDf1S2",
+  "published_at": "2026-09-04T21:51:25Z",
+  "collected_at": "2026-12-04T21:51:25Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  },
+  "video_id": "bet8DTihO34"
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "0505a7ca13d43851",
+  "content_hash": "b6a8a2c5ae6df0acfaf22c8ee02f991a",
+  "source_domain": "kompas.com",
+  "title": "Saksi Mahkota Beberkan Aliran THR untuk Pejabat Forkopimda di Sidang Kasus Korupsi Bupati Cilacap",
+  "snippet": "SEMARANG, KOMPAS.com - Sidang perkara dugaan korupsi yang menjerat Bupati Cilacap nonaktif Syamsul Auliya Rachman kembali mengungkap fakta baru terkait dugaan pembagian tunjangan hari raya (THR) ...",
+  "url": "https://regional.kompas.com/read/2026/09/05/162000978/saksi-mahkota-beberkan-aliran-thr-untuk-pejabat-forkopimda-di-sidang-kasus",
+  "published_at": "2026-09-05T09:20:00Z",
+  "collected_at": "2026-12-04T21:48:28Z",
+  "tone": -5.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "fd5b15b0da076bb8",
+  "content_hash": "8c567dcb9de4ab245bb5bd1cf6823a55",
+  "source_domain": "kompas.id",
+  "title": "Perjuangan Guru agar Tunjangan Sertifikasi Segera Cair, Menyebut Pejabat hingga Pemengaruh",
+  "snippet": "Perjuangan Guru agar Tunjangan Sertifikasi Segera Cair, Menyebut Pejabat hingga Pemengaruh",
+  "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPa2FEenhaN2p1ZDlQSW5ZZEJfQjFnSGVXT3dnVW1mcXFCdUtWcVdLM1FsOHJvdGdPaDhvNnJxbnh2X1VsU21hdUJJelpLamducVFOa1Bwd21lZGcycnBfeEpQZmZ1SjlfUW5TLWVKSUs3UlRSRVRVTTJPR3E4VkNWeDVqVjRObkthSFlBdG91TThDUUFiS21oYy01ZTN1QWNyZW5vaUVCRFRCckZzSkdpcXBKZDg1YTNxbE92WFF3?oc=5",
+  "published_at": "2026-10-12T07:00:00Z",
+  "collected_at": "2026-12-04T21:46:48Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "fee048bad34da23f",
+  "content_hash": "30639c04a0746b6d1afca28a689d1686",
+  "source_domain": "berandankrinews.com",
+  "title": "Mantan Pejabat DPRD Nunukan Resmi Jadi Tersangka Korupsi Tunjangan Perumahan, Kerugian Daerah Capai Rp3,4 Miliar",
+  "snippet": "Mantan Pejabat DPRD Nunukan Resmi Jadi Tersangka Korupsi Tunjangan Perumahan, Kerugian Daerah Capai Rp3,4 Miliar",
+  "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPdEVNaTJ1cm1GaWRaWFkwa0t5aTVqTU9BTUdna1NReW9tTVRpVkQtT0FlX2xzN3pvVmJvZUphSTlYbGlCXzBsdURaQ1FIWUxCSDUzdnBGajVITkJkVDFaR0V6bDRtUWhjdTVGcXVIRDhXZTc3RVRxR2NZRGg3cGh0UC1FbU1VeHppQ1JLM3ZCX3JMckcwS1dyNFhqdDUtT1Jhc3oyb1BmX0dtRUNjRW5TOXBjX0F2dHB1VTRLLVgxM2NSLWpYNE92M1FTbWdTeFdvdDBzSGJzc3pKMWs?oc=5",
+  "published_at": "2026-10-20T07:00:00Z",
+  "collected_at": "2026-12-04T21:46:48Z",
+  "tone": -10.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "3821ce78ce08c1ba",
+  "content_hash": "fb559e008aee61d4f8f04e7e48989a1e",
+  "source_domain": "tribunnews.com",
+  "title": "Gaji dan Tunjangan 49 Menteri, 59 Wamen dan 26 Wantimpres di Kabinet Prabowo-Gibran",
+  "snippet": "Tak semua pejabat menerima komponen penghasilan yang sama. Simak aturan gaji, tunjangan, dan fasilitas yang melekat pada jabatan mereka.",
+  "url": "https://kaltim.tribunnews.com/news/1171307/gaji-dan-tunjangan-49-menteri-59-wamen-dan-26-wantimpres-di-kabinet-prabowo-gibran",
+  "published_at": "2026-10-23T09:56:00Z",
+  "collected_at": "2026-12-04T21:48:25Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "video",
+  "id": "0cb43717e416fbfd",
+  "content_hash": "1db2bb055b14b704fe9b65e0656018a9",
+  "source_domain": "Netizen UPDATE",
+  "title": "TERUNGKAP! Gaji dan Tunjangan Pejabat Negara Indonesia",
+  "snippet": "Berapa sebenarnya gaji dan fasilitas yang diterima para pejabat negara di Indonesia? Mulai dari Presiden, Wakil Presiden, menteri, anggota DPR, DPD, pejabat tinggi negara, gubernur, bupati, hingga wali kota. Setiap jabatan memiliki ketentuan penghasilan dan fasilitas yang berbeda-beda. Dalam video",
+  "url": "https://youtube.com/watch?v=BxdcxxE43Ac",
+  "published_at": "2026-11-08T12:46:29Z",
+  "collected_at": "2026-12-04T21:50:50Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 237,
+   "likes": 2,
+   "comments": 0
+  },
+  "video_id": "BxdcxxE43Ac"
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "8ebbf1a2e1166d8f",
+  "content_hash": "c06ef319b2263e73067a6822f7d427ba",
+  "source_domain": "kumparan.com",
+  "title": "Gaji dan Tunjangan Pejabat Negara Kena Pajak? Cek Siapa yang Menanggungnya - kumparan.com",
+  "snippet": "Gaji dan Tunjangan Pejabat Negara Kena Pajak? Cek Siapa yang Menanggungnya - .com",
+  "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNRk9mY0VfVWRDTDFySjVLcDBMUmhSc1RZOWViWUR3UC1LeklXLVpCbWVqbWJyVnFoZ1lLdXpZenRPbS04OXZtSmw1MzRUOUtlYnVkLTJOOE5HbUd2ZXV2SUZjOEpJa25Rd0t0WnpkSktCR1pqUlF6NW55S3V6T2lWZFpqTXl2eWtJTUlqemNuN0JJS2phUmVsQVpCeExfaV9jU0k4d29nMFpZMFg1czZJeU1hM3VyUzZOUHUydmJIU3k0OWlmZTd30gHPAUFVX3lxTE1Sdl9sSUk1UVhwYjdobmlBSkdaNGM2VXRaYkVLMFBKM2Jtckk2elZzaEVXMUhSR19Sbzd2ZXhGc0VJeVo3UGEtQldDTG9BY1JuVWZ6cUhuQ0pFMWcwNjBCSm1WeG1QcGRVRDdwMUpWakdZSGdtRzZGbnhGQTNMQjg4Ukh6UkFmQkpRNUxHcW1vdmRZZVh4azgzUHNVMTk1dkFSZWJ4QmNxMFd2a1JwZmpZN29UNEVVN2tnY09YNVlSd0E1aGZTOEtURWVfSmVWQQ?oc=5",
+  "published_at": "2026-11-13T08:00:00Z",
+  "collected_at": "2026-12-04T21:46:51Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "37365b162975b482",
+  "content_hash": "3c9cd511e1672f26de87c2e45fe6023e",
+  "source_domain": "kompas.com",
+  "title": "Kontroversi Hak dan Tunjangan Mantan Wapres Gibran",
+  "snippet": "Layakkah hak-hak penghargaan negara diberikan kepada pejabat yang syarat pencalonannya dibatalkan pengadilan?",
+  "url": "https://nasional.kompas.com/read/2026/11/15/11450071/kontroversi-hak-dan-tunjangan-mantan-wapres-gibran",
+  "published_at": "2026-11-14T17:00:00Z",
+  "collected_at": "2026-12-04T21:49:43Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "075c707bd9ae33db",
+  "content_hash": "3431286250898b4e088bb9a686ef5231",
+  "source_domain": "idntimes.com",
+  "title": "Benarkah Pajak Gaji Pejabat Negara Dibayar Pemerintah?",
+  "snippet": "Pajak Gaji Pejabat Negara ditanggung pemerintah untuk gaji dan tunjangan rutin sesuai PP 80/2010, sedangkan honorarium tetap dikenai PPh final hingga 15 persen.",
+  "url": "https://idntimes.com/business/economy/benarkah-pajak-gaji-pejabat-negara-dibayar-pemerintah-00-gshdq-sdrv7v",
+  "published_at": "2026-11-17T00:03:00Z",
+  "collected_at": "2026-12-04T21:47:37Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "58fd86e63f515e7e",
+  "content_hash": "da9cb669325c6caee41ce4af11e33097",
+  "source_domain": "vietnam.vn",
+  "title": "Kelompok pejabat dan karyawan tersebut mengusulkan untuk menerima tunjangan satu kali sebesar 36 juta VND.",
+  "snippet": "Kelompok pejabat dan karyawan tersebut mengusulkan untuk menerima tunjangan satu kali sebesar 36 juta VND.",
+  "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZmhoYjEzcEhIVVNBRDduMTNydUtOMkN0YXA2QkV6RmVzQjd1cV9kMktjcDdEZTJCNjdFVTFVT3lTckhuaDRaLVItLUNUMDNWTmZsbWtaY1JTNEpVbGlGMlpzWjRuUmNCa3JfdjZ3VXRlSE16Z0x6eklOLUVRck94bVJpZTh2UldQQmZkdV8zNl85SFhoaTNicGwzY1U?oc=5",
+  "published_at": "2026-11-21T08:00:00Z",
+  "collected_at": "2026-12-04T21:46:51Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "38afce0d0096de2b",
+  "content_hash": "d591fccd5d9ca5fb9a6a042448c32c8a",
+  "source_domain": "kumparan.com",
+  "title": "Jurang Pendapatan",
+  "snippet": "Loh, yang naikkan tunjangan Hakim itu siapa? Kemudian, pejabat bareng gaji yang gede-gede diminta menoleh ke bawah, yaitu pada orang-orang yang istilahnya \"asap dapur cuma mengepul senin-kamis.\" Kita ...",
+  "url": "https://kumparan.com/ermansyah-r-hindi/jurang-pendapatan-28cdJ4Kpd52",
+  "published_at": "2026-11-22T23:27:00Z",
+  "collected_at": "2026-12-04T21:47:37Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "2266fb9b7628e3ec",
+  "content_hash": "f1c402db1a90ce728b4f41c5808db8bb",
+  "source_domain": "tribunnews.com",
+  "title": "Kasus Korupsi DPRD Nunukan, Eks Pejabat Setwan Ditahan Terkait Rekayasa Tunjangan Perumahan",
+  "snippet": "KORUPSI TUNJANGAN PERUMAHAN - Tersangka HW, mantan Kepala Subbagian Umum Sekretariat DPRD Nunukan, dalam perkara dugaan korupsi tunjangan perumahan anggota DPRD Nunukan tahun anggaran 2016-2017. HW ...",
+  "url": "https://kaltim.tribunnews.com/kalimantan-utara/1175566/kasus-korupsi-dprd-nunukan-eks-pejabat-setwan-ditahan-terkait-rekayasa-tunjangan-perumahan",
+  "published_at": "2026-11-25T14:19:00Z",
+  "collected_at": "2026-12-04T21:47:34Z",
+  "tone": -10.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "c099039b5184b7e8",
+  "content_hash": "2293bfd1725781f5b9d66d6e35c447b6",
+  "source_domain": "wartabanjar.com",
+  "title": "Eks Pejabat Setwan Nunukan Susul Bekas Atasan ke Rutan, Disangka Korupsi Tunjangan Perumahan",
+  "snippet": "WARTABANJAR.COM, NUNUKAN - Kendati sudah lama berlalu, Kejaksaan Negeri (Kejari) Nunukan Provinsi Kalimantan Utara tetap menyelidikan kasus dugaan ...",
+  "url": "https://wartabanjar.com/2026/11/25/eks-pejabat-setwan-nunukan-susul-bekas-atasan-ke-rutan-disangka-korupsi-tunjangan-perumahan",
+  "published_at": "2026-11-25T15:53:00Z",
+  "collected_at": "2026-12-04T21:47:34Z",
+  "tone": -3.23,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "9ca7f614eb9675b2",
+  "content_hash": "1d5d7db150d957baea560c04d47708f3",
+  "source_domain": "radarnusantara.com",
+  "title": "196 Km Jalan Rusak, AMIRA Desak Pemkab Pandeglang Pangkas Anggaran Perjalanan Dinas dan Tunjangan Pejabat",
+  "snippet": "196 Km Jalan Rusak, AMIRA Desak Pemkab Pandeglang Pangkas Anggaran Perjalanan Dinas dan Tunjangan Pejabat",
+  "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPQ3lJT0QzNV9kSFJuTjJQOVdjMWJCMEh3bTdlVUcxMHcxank0M0hOWUFTQXdUMmZtVHZaTUpMVG96OTBtaU41Mmh4TnVFaV9UTTFZYmJBUzNiRzlwUVEwSFNoUjFtR3BUUWlaeFR5TFN6cWpCNWh5SHNRSXJoUm8tN1FwRW5oUjA?oc=5",
+  "published_at": "2026-11-28T00:00:00Z",
+  "collected_at": "2026-12-04T21:46:51Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ },
+ {
+  "tema": "Politik",
+  "topic": "Tunjangan_Pejabat",
+  "kind": "news",
+  "id": "315cdb2681626da4",
+  "content_hash": "1fc0a3a0032b4916fe69c89dbdbc1faa",
+  "source_domain": "jawapos.com",
+  "title": "Kelebihan Bayar Tunjangan Dewan Rp1,39 Miliar, Pejabat Seruyan Saling Lempar",
+  "snippet": "Temuan kelebihan pembayaran tunjangan dan dana operasional DPRD Kabupaten Seruyan sebesar Rp1,39 miliar oleh BPK RI.",
+  "url": "https://kaltengpos.jawapos.com/hukum-peristiwa/2611300014/kelebihan-bayar-tunjangan-dewan-rp139-miliar-pejabat-seruyan-saling-lempar",
+  "published_at": "2026-11-30T06:00:00Z",
+  "collected_at": "2026-12-04T21:47:32Z",
+  "tone": 0.0,
+  "metrics": {
+   "views": 0,
+   "likes": 0,
+   "comments": 0
+  }
+ }
+]
