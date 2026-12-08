@@ -2,5 +2,3 @@ __pycache__
 *.pyc
 target
 .venv
-/laporan.pdf
-/artikel-draft.pdf
