@@ -1,0 +1,53 @@
+26/12/08 13:05:37 INFO SparkContext: Running Spark version 3.5.6
+26/12/08 13:05:37 INFO SparkContext: OS info Linux, 7.3.6-3-cachyos, amd64
+26/12/08 13:05:37 INFO SparkContext: Java version 11.0.27
+26/12/08 13:05:37 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/08 13:05:37 INFO ResourceUtils: ==============================================================
+26/12/08 13:05:37 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/08 13:05:37 INFO ResourceUtils: ==============================================================
+26/12/08 13:05:37 INFO SparkContext: Submitted application: isu-publik-aft
+26/12/08 13:05:37 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/08 13:05:37 INFO ResourceProfile: Limiting resource is cpu
+26/12/08 13:05:37 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/08 13:05:37 INFO SecurityManager: Changing view acls to: spark
+26/12/08 13:05:37 INFO SecurityManager: Changing modify acls to: spark
+26/12/08 13:05:37 INFO SecurityManager: Changing view acls groups to: 
+26/12/08 13:05:37 INFO SecurityManager: Changing modify acls groups to: 
+26/12/08 13:05:37 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/08 13:05:38 INFO Utils: Successfully started service 'sparkDriver' on port 43925.
+26/12/08 13:05:38 INFO SparkEnv: Registering MapOutputTracker
+26/12/08 13:05:38 INFO SparkEnv: Registering BlockManagerMaster
+26/12/08 13:05:38 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/08 13:05:38 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/08 13:05:38 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/08 13:05:38 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-61e6d1d9-3c2f-4e2b-9c1a-1ca0d0b61859
+26/12/08 13:05:38 INFO MemoryStore: MemoryStore started with capacity 127.2 MiB
+26/12/08 13:05:38 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/08 13:05:38 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/08 13:05:38 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/08 13:05:39 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://spark-master:7077...
+26/12/08 13:05:39 INFO TransportClientFactory: Successfully created connection to spark-master/172.28.0.4:7077 after 37 ms (0 ms spent in bootstraps)
+26/12/08 13:05:39 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261208130539-0001
+26/12/08 13:05:39 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261208130539-0001/0 on worker-20261208121518-172.28.0.5-42161 (172.28.0.5:42161) with 4 core(s)
+26/12/08 13:05:39 INFO StandaloneSchedulerBackend: Granted executor ID app-20261208130539-0001/0 on hostPort 172.28.0.5:42161 with 4 core(s), 1024.0 MiB RAM
+26/12/08 13:05:39 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 46055.
+26/12/08 13:05:39 INFO NettyBlockTransferService: Server created on 83108fbf336f:46055
+26/12/08 13:05:39 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/08 13:05:39 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, 83108fbf336f, 46055, None)
+26/12/08 13:05:39 INFO BlockManagerMasterEndpoint: Registering block manager 83108fbf336f:46055 with 127.2 MiB RAM, BlockManagerId(driver, 83108fbf336f, 46055, None)
+26/12/08 13:05:39 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, 83108fbf336f, 46055, None)
+26/12/08 13:05:39 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, 83108fbf336f, 46055, None)
+26/12/08 13:05:39 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261208130539-0001/0 is now RUNNING
+26/12/08 13:05:39 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+[data] target=days_to_threshold isu=98 event=59 censored=39 (duration 0 -> 0.5: 6)
+26/12/08 13:06:07 WARN InstanceBuilder: Failed to load implementation from:dev.ludovic.netlib.blas.JNIBLAS
+[fold 1] latih=81 uji=17
+[fold 2] latih=81 uji=17
+[fold 3] latih=78 uji=20
+[fold 4] latih=71 uji=27
+[fold 5] latih=81 uji=17
+[metrik] C-index=0.537 (pasangan=3083)
+  mean   : RMSE=21.865 MAE=13.157
+  median : RMSE=15.126 MAE=9.424
+  median bulat: RMSE=15.132 MAE=9.407
+Selesai. Hasil di hdfs://namenode:8020/uas/kelompok2/isu_publik/output/aft_threshold_*

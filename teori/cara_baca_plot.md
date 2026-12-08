@@ -1,4 +1,4 @@
-Keempat grafik di folder `plots/` tersebut berfungsi untuk memvalidasi kualitas dataset sekaligus menunjukkan pola umur atensi isu di Indonesia sebelum masuk ke tahap pemodelan *Machine Learning*.
+Keempat grafik di folder `assets/` tersebut berfungsi untuk memvalidasi kualitas dataset sekaligus menunjukkan pola umur atensi isu di Indonesia sebelum masuk ke tahap pemodelan *Machine Learning*.
 
 ### 1. Grafik Komposisi Data per Tema (`row_composition_per_tema.png`)
 
@@ -14,9 +14,9 @@ Grafik batang bertumpuk (*stacked bar chart*) ini menunjukkan seberapa banyak da
 
 ### 2. Grafik Proporsi Isu Belum Meluruh (`censored_share_per_tema.png`)
 
-Dalam analisis siklus hidup, istilah ***censored*** berarti hingga batas akhir pengamatan (30 November 2026), intensitas pemberitaan isu tersebut **belum turun di bawah 10% dari puncaknya**—artinya isunya masih terus dibahas atau baru meledak di akhir periode:
+Grafik ini memakai definisi ambang 10%, jadi statusnya disebut **`censored_threshold`**: hingga batas akhir pengamatan (30 November 2026), intensitas pemberitaan isu tersebut **belum turun di bawah 10% dari puncaknya**—artinya isunya masih terus dibahas atau baru meledak di akhir periode. Ini berbeda dari **`censored_half`** (belum turun di bawah 50% puncak), yang jumlahnya lebih sedikit (12 isu vs 39 isu).
 
-* **Sumbu X & Y:** Sumbu mendatar adalah tema isu, sedangkan sumbu tegak (`0.0` sampai `1.0`) adalah persentase topik yang berstatus *censored* (`0.70` = 70%).
+* **Sumbu X & Y:** Sumbu mendatar adalah tema isu, sedangkan sumbu tegak (`0.0` sampai `1.0`) adalah persentase topik yang berstatus `censored_threshold` (`0.70` = 70%).
 * **Cara Membaca & Insight:** **Ekonomi (~70%)** dan **Teknologi (~53%)** memiliki batang tertinggi, menandakan banyak isu di dua bidang ini bersifat jangka panjang dan terus bergulir (seperti harga emas, kurs rupiah, atau regulasi digital). Sebaliknya, **Politik (~10%)** paling rendah karena isu politik di Indonesia cenderung meledak singkat lalu cepat digantikan isu baru.
 
 

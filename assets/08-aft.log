@@ -1,0 +1,11 @@
+[data] isu=98 event=86 censored=12 (duration 0 -> 0.5: 6)
+[fold 1] latih=81 uji=17
+[fold 2] latih=81 uji=17
+[fold 3] latih=78 uji=20
+[fold 4] latih=71 uji=27
+[fold 5] latih=81 uji=17
+[metrik] C-index=0.704 (pasangan=3515)
+  mean   : RMSE=2.751 MAE=1.566
+  median : RMSE=2.427 MAE=1.276
+  median bulat: RMSE=2.449 MAE=1.209
+Selesai. Hasil di hdfs://namenode:8020/uas/kelompok2/isu_publik/output/aft_*
