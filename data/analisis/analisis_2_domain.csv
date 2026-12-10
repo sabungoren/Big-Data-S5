@@ -1,0 +1,76 @@
+tema,kind,peringkat,source_domain,jumlah
+Bencana,comment,1,tvOneNews,389
+Bencana,comment,2,KOMPASTV,266
+Bencana,comment,3,METRO TV,215
+Bencana,comment,4,KOMPASTV JAWA TIMUR,187
+Bencana,comment,5,Official iNews,172
+Bencana,news,1,kompas.com,1289
+Bencana,news,2,detik.com,982
+Bencana,news,3,antaranews.com,921
+Bencana,news,4,tribunnews.com,436
+Bencana,news,5,metrotvnews.com,263
+Bencana,video,1,METRO TV,32
+Bencana,video,2,tvOneNews,18
+Bencana,video,3,KOMPASTV,13
+Bencana,video,4,CNN Indonesia,12
+Bencana,video,5,Official iNews,11
+Ekonomi,comment,1,CNN Indonesia,551
+Ekonomi,comment,2,METRO TV,450
+Ekonomi,comment,3,Kompas.com,333
+Ekonomi,comment,4,Liputan6,292
+Ekonomi,comment,5,Official iNews,288
+Ekonomi,news,1,kompas.com,1829
+Ekonomi,news,2,kontan.co.id,1656
+Ekonomi,news,3,antaranews.com,1431
+Ekonomi,news,4,detik.com,1359
+Ekonomi,news,5,tribunnews.com,1082
+Ekonomi,video,1,METRO TV,25
+Ekonomi,video,2,KONTAN TV,20
+Ekonomi,video,3,CNN Indonesia,16
+Ekonomi,video,4,BeritaSatu,13
+Ekonomi,video,5,Kompas.com,12
+Hiburan,comment,1,MPL Indonesia,1727
+Hiburan,comment,2,Rayna Musik,758
+Hiburan,comment,3,Windah Basudara,560
+Hiburan,comment,4,The AFC Hub,480
+Hiburan,comment,5,KOMPASTV,331
+Hiburan,news,1,detik.com,1593
+Hiburan,news,2,kompas.com,1144
+Hiburan,news,3,jawapos.com,1098
+Hiburan,news,4,antaranews.com,961
+Hiburan,news,5,tribunnews.com,927
+Hiburan,video,1,MPL Indonesia,22
+Hiburan,video,2,Rayna Musik,13
+Hiburan,video,3,METRO TV,11
+Hiburan,video,4,Windah Basudara,8
+Hiburan,video,5,The AFC Hub,6
+Politik,comment,1,METRO TV,746
+Politik,comment,2,KOMPASTV,712
+Politik,comment,3,Kompas.com,685
+Politik,comment,4,Official iNews,612
+Politik,comment,5,Liputan6,487
+Politik,news,1,kompas.com,1334
+Politik,news,2,detik.com,922
+Politik,news,3,tribunnews.com,611
+Politik,news,4,antaranews.com,323
+Politik,news,5,jawapos.com,197
+Politik,video,1,METRO TV,19
+Politik,video,2,KOMPASTV,14
+Politik,video,3,Official iNews,12
+Politik,video,4,BeritaSatu,11
+Politik,video,5,Kompas.com,11
+Teknologi,comment,1,iTechLife,400
+Teknologi,comment,2,Kaji Tutorial,217
+Teknologi,comment,3,Kompas.com,201
+Teknologi,comment,4,GadgetIn,160
+Teknologi,comment,5,iamcherish ios,160
+Teknologi,news,1,kompas.com,395
+Teknologi,news,2,detik.com,253
+Teknologi,news,3,antaranews.com,139
+Teknologi,news,4,jawapos.com,135
+Teknologi,news,5,liputan6.com,77
+Teknologi,video,1,METRO TV,13
+Teknologi,video,2,Kaji Tutorial,9
+Teknologi,video,3,Apple,6
+Teknologi,video,4,iTechLife,5
+Teknologi,video,5,Kompas.com,3

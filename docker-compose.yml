@@ -1,0 +1,76 @@
+
+services:
+  namenode:
+    image: apache/hadoop:3.4.3
+    container_name: namenode
+    hostname: namenode
+    user: root
+    command: >
+      bash -c "
+        mkdir -p /tmp/hadoop-data/namenode &&
+        chown -R hadoop:hadoop /tmp/hadoop-data/namenode &&
+        if [ ! -d /tmp/hadoop-data/namenode/current ]; then
+          su -s /bin/bash hadoop -c '/opt/hadoop/bin/hdfs namenode -format -force -nonInteractive';
+        fi &&
+        su -s /bin/bash hadoop -c '/opt/hadoop/bin/hdfs namenode'
+      "
+    ports:
+      - "9870:9870"
+      - "8020:8020"
+    volumes:
+      - ./conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - namenode-data:/tmp/hadoop-data
+
+  datanode1:
+    image: apache/hadoop:3.4.3
+    container_name: datanode1
+    hostname: datanode1
+    user: root
+    command: >
+      bash -c "
+        mkdir -p /tmp/hadoop-data/datanode &&
+        chown -R hadoop:hadoop /tmp/hadoop-data/datanode &&
+        su -s /bin/bash hadoop -c '/opt/hadoop/bin/hdfs datanode'
+      "
+    volumes:
+      - ./conf/core-site.xml:/opt/hadoop/etc/hadoop/core-site.xml:ro
+      - ./conf/hdfs-site.xml:/opt/hadoop/etc/hadoop/hdfs-site.xml:ro
+      - datanode1-data:/tmp/hadoop-data
+    depends_on: [namenode]
+
+  spark-master:
+    build:
+      context: .
+      dockerfile: Dockerfile.spark
+    image: bigdata-spark-mllib:3.5.6
+    container_name: spark-master
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.master.Master"]
+    ports:
+      - "7077:7077"
+      - "8080:8080"
+      - "4040:4040"
+    volumes:
+      - ./app:/opt/spark-apps:ro
+      - ./data:/opt/spark-data:ro
+      - ./conf/core-site.xml:/opt/spark/conf/core-site.xml:ro
+    depends_on: [namenode, datanode1]
+
+  spark-worker-1:
+    build:
+      context: .
+      dockerfile: Dockerfile.spark
+    image: bigdata-spark-mllib:3.5.6
+    container_name: spark-worker-1
+    command: ["/opt/spark/bin/spark-class", "org.apache.spark.deploy.worker.Worker", "spark://spark-master:7077"]
+    ports:
+      - "8081:8081"
+    volumes:
+      - ./app:/opt/spark-apps:ro
+      - ./data:/opt/spark-data:ro
+      - ./conf/core-site.xml:/opt/spark/conf/core-site.xml:ro
+    depends_on: [spark-master]
+
+volumes:
+  namenode-data:
+  datanode1-data:
